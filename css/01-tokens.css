@@ -1,0 +1,35 @@
+:root {
+  --bg-newsprint: #F4EFE6;
+  --bg-paper-alt: #EAE2D3;
+  --bg-ink-bar: #1A1918;
+
+  --text-ink: #1A1918;
+  --text-muted: #524E48;
+  --text-inverse: #F4EFE6;
+
+  --accent-crimson: #8B1E1E;
+  --accent-ochre: #9A6B26;
+  --border-hairline: #C7BEB0;
+  --border-heavy: #1A1918;
+
+  --font-display: 'Playfair Display', Georgia, serif;
+  --font-body: 'Newsreader', 'Times New Roman', serif;
+  --font-mono: 'Space Mono', monospace;
+
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1.0625rem;
+  --text-lg: 1.35rem;
+  --text-xl: 1.85rem;
+  --text-2xl: 2.5rem;
+  --text-masthead: clamp(2.2rem, 5.5vw, 4.4rem);
+
+  --hero-grid-columns: 6fr 4fr 2fr;
+
+  --space-xs: 0.5rem;
+  --space-sm: 1rem;
+  --space-md: 1.5rem;
+  --space-lg: 2.5rem;
+  --space-xl: 4rem;
+  --container-max: 1320px;
+}

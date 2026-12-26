@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Newsroom &amp; Reader Tips — VIRALPHOBIA</title>
+  <link rel="stylesheet" href="css/01-tokens.css">
+  <link rel="stylesheet" href="css/02-structure.css">
+  <link rel="stylesheet" href="css/03-editorial.css">
+</head>
+<body>
+  <div class="page-wrapper">
+    <div class="masthead-meta">
+      <span>MASTHEAD &amp; DIGITAL ETHICS CHARTER</span>
+      <span>SATURDAY, DECEMBER 26, 2026 &bull; DHAKA, BANGLADESH</span>
+      <span>READER TIP DESK</span>
+    </div>
+
+    <header class="masthead-header">
+      <h1 class="masthead-title"><a href="index.html">VIRALPHOBIA</a></h1>
+      <p class="masthead-tagline">Inside Bangladesh’s Clout-Chasing Culture, Reckless Trends &amp; The Untold Aftermath</p>
+    </header>
+
+    <nav class="primary-nav" aria-label="Main Navigation">
+      <input type="checkbox" id="nav-toggle" class="nav-toggle-input">
+      <label for="nav-toggle" class="nav-toggle-label">&#9776; SECTIONS</label>
+      <ul class="nav-links">
+        <li><a href="index.html">Front Page</a></li>
+        <li><a href="desks.html">Section Desks</a></li>
+        <li><a href="story.html">Feature Investigation</a></li>
+        <li><a href="newsroom.html" class="active">Newsroom &amp; Tips</a></li>
+      </ul>
+      <span class="byline" style="margin-bottom: 0;">ETHICS CHARTER</span>
+    </nav>
+
+    <main class="newsroom-grid">
+      <section>
+        <span class="kicker-label">Editorial Masthead</span>
+        <h2 class="headline-secondary">The Journalists Tracking the Aftermath</h2>
+        <p style="margin-bottom: var(--space-md);">
+          VIRALPHOBIA refuses to amplify dangerous stunts or humiliate everyday citizens for clicks. We investigate what happens after the cameras turn off—giving a voice to vendors, commuters, and families affected by reckless social media trends.
+        </p>
+
+        <div class="staff-grid">
+          <div style="border: 1px solid var(--border-heavy); padding: var(--space-sm); background-color: var(--bg-paper-alt);">
+            <span class="kicker-label">Editor-in-Chief</span>
+            <h3 class="headline-digest">Nadia Rahman</h3>
+            <p class="byline" style="margin-bottom: 0;">Leads digital ethics &amp; editorial standards.</p>
+          </div>
+
+          <div style="border: 1px solid var(--border-heavy); padding: var(--space-sm); background-color: var(--bg-paper-alt);">
+            <span class="kicker-label">Stunts &amp; Safety Lead</span>
+            <h3 class="headline-digest">Tasneem Ahmed</h3>
+            <p class="byline" style="margin-bottom: 0;">Covers high-risk viral trends &amp; public safety.</p>
+          </div>
+
+          <div style="border: 1px solid var(--border-heavy); padding: var(--space-sm); background-color: var(--bg-paper-alt);">
+            <span class="kicker-label">Aftermath Reporter</span>
+            <h3 class="headline-digest">Rafid Kabir</h3>
+            <p class="byline" style="margin-bottom: 0;">Follows up with consumers &amp; viral subjects.</p>
+          </div>
+
+          <div style="border: 1px solid var(--border-heavy); padding: var(--space-sm); background-color: var(--bg-paper-alt);">
+            <span class="kicker-label">Privacy &amp; Cyber Desk</span>
+            <h3 class="headline-digest">Farhana Chowdhury</h3>
+            <p class="byline" style="margin-bottom: 0;">Investigates emergency filming &amp; online scams.</p>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <span class="kicker-label">Reader Tip Line</span>
+        <h2 class="headline-secondary">Report a Harmful Viral Trend</h2>
+        <p style="margin-bottom: var(--space-sm);">
+          Witnessed a dangerous stunt, a misleading beauty product live stream, or unconsented accident filming? Share the details below.
+        </p>
+
+        <form class="tip-form" action="#tip-confirmed">
+          <div class="form-group">
+            <label for="reader-name" class="byline" style="margin-bottom: 0;">Your Name (or Alias) *</label>
+            <input type="text" id="reader-name" name="name" placeholder="e.g., Tanvir Hasan" required minlength="2">
+          </div>
+
+          <div class="form-group">
+            <label for="reader-email" class="byline" style="margin-bottom: 0;">Email for Follow-Up *</label>
+            <input type="email" id="reader-email" name="email" placeholder="reader@example.com" required>
+          </div>
+
+          <div class="form-group">
+            <label for="tip-desk" class="byline" style="margin-bottom: 0;">Relevant Desk</label>
+            <select id="tip-desk" name="desk">
+              <option value="cheap">Cheap Trends (Staged charity / pranks)</option>
+              <option value="aftermath">The Aftermath (Harmful viral products)</option>
+              <option value="stunts">Reckless Stunts (Dangerous public reels)</option>
+              <option value="ethics">Privacy &amp; Ethics (Unconsented filming)</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="tip-details" class="byline" style="margin-bottom: 0;">Trend Link &amp; Context *</label>
+            <textarea id="tip-details" name="details" rows="4" placeholder="Describe the viral trend or paste the link here..." required minlength="10"></textarea>
+          </div>
+
+          <a href="#tip-confirmed" class="btn-submit">Submit Tip to Verification Desk</a>
+        </form>
+      </section>
+    </main>
+
+    <div id="tip-confirmed" class="css-modal" role="dialog" aria-labelledby="modal-title">
+      <div class="modal-box">
+        <span class="kicker-label">Dispatch Logged</span>
+        <h3 id="modal-title" class="headline-secondary">Tip Received by VIRALPHOBIA Desk</h3>
+        <p style="margin: var(--space-sm) 0;">
+          Thank you for helping us document the real-world impact of viral trends. Our editors will review your submission for an upcoming aftermath report.
+        </p>
+        <a href="#" class="btn-submit">Return to Newsroom</a>
+      </div>
+    </div>
+
+    <footer class="broadsheet-footer">
+      <div><strong>VIRALPHOBIA</strong> &bull; Masthead &amp; Ethics</div>
+      <div>
+        <a href="index.html">Front Page</a> &bull;
+        <a href="desks.html">Section Desks</a> &bull;
+        <a href="story.html">Feature Read</a> &bull;
+        <a href="newsroom.html">Submit a Tip</a>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>

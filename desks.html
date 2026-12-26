@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Section Desks — VIRALPHOBIA</title>
+  <link rel="stylesheet" href="css/01-tokens.css">
+  <link rel="stylesheet" href="css/02-structure.css">
+  <link rel="stylesheet" href="css/03-editorial.css">
+</head>
+<body>
+  <div class="page-wrapper">
+    <div class="masthead-meta">
+      <span>ARCHIVE EDITION &bull; 4 EDITORIAL DESKS</span>
+      <span>SATURDAY, DECEMBER 26, 2026 &bull; DHAKA, BANGLADESH</span>
+      <span>PURE-CSS CATEGORY FILTER</span>
+    </div>
+
+    <header class="masthead-header">
+      <h1 class="masthead-title"><a href="index.html">VIRALPHOBIA</a></h1>
+      <p class="masthead-tagline">Inside Bangladesh’s Clout-Chasing Culture, Reckless Trends &amp; The Untold Aftermath</p>
+    </header>
+
+    <nav class="primary-nav" aria-label="Main Navigation">
+      <input type="checkbox" id="nav-toggle" class="nav-toggle-input">
+      <label for="nav-toggle" class="nav-toggle-label">&#9776; SECTIONS</label>
+      <ul class="nav-links">
+        <li><a href="index.html">Front Page</a></li>
+        <li><a href="desks.html" class="active">Section Desks</a></li>
+        <li><a href="story.html">Feature Investigation</a></li>
+        <li><a href="newsroom.html">Newsroom &amp; Tips</a></li>
+      </ul>
+      <span class="byline" style="margin-bottom: 0;">8 VERIFIED REPORTS</span>
+    </nav>
+
+    <main>
+      <div style="margin-bottom: var(--space-md);">
+        <span class="kicker-label">Editorial Archive</span>
+        <h2 class="headline-secondary">Filter Investigations by Desk</h2>
+      </div>
+
+      <input type="radio" name="desk-filter" id="tab-all" class="filter-radio" checked>
+      <input type="radio" name="desk-filter" id="tab-cheap" class="filter-radio">
+      <input type="radio" name="desk-filter" id="tab-aftermath" class="filter-radio">
+      <input type="radio" name="desk-filter" id="tab-stunts" class="filter-radio">
+      <input type="radio" name="desk-filter" id="tab-ethics" class="filter-radio">
+
+      <div class="filter-tabs" role="tablist" aria-label="Filter stories by desk">
+        <label for="tab-all">All Desks (8)</label>
+        <label for="tab-cheap">Cheap Trends (2)</label>
+        <label for="tab-aftermath">The Aftermath (2)</label>
+        <label for="tab-stunts">Reckless Stunts (2)</label>
+        <label for="tab-ethics">Privacy &amp; Ethics (2)</label>
+      </div>
+
+      <section class="archive-grid">
+        <article class="story-card card-horizontal" data-desk="cheap">
+          <figure style="margin: 0;">
+            <div class="media-box ratio-16-10">
+              <img src="assets/photo-1.jpg" alt="Late-night blanket distribution filmed on a city sidewalk">
+            </div>
+            <figcaption>Midnight filming on winter sidewalks. Photo: Social Archive</figcaption>
+          </figure>
+          <div>
+            <span class="kicker-label">Cheap Trends &bull; Core Report</span>
+            <h3 class="headline-secondary"><a href="story.html">Charity Under the Flashlight: Waking Pavement Sleepers for Viral Blanket Reels</a></h3>
+            <p class="byline">By Tasneem Ahmed &bull; Dec 26, 2026</p>
+            <p>How late-night creators turn winter relief into staged video content, disturbing resting workers and stripping away human dignity.</p>
+          </div>
+        </article>
+
+        <article class="story-card card-vertical" data-desk="aftermath">
+          <figure style="margin: 0;">
+            <div class="media-box ratio-1-1">
+              <img src="assets/photo-2.jpg" alt="Seized counterfeit viral cosmetics displayed after raid">
+            </div>
+            <figcaption>BSTI raid seizure. Photo: Archive</figcaption>
+          </figure>
+          <div style="margin-top: 0.6rem;">
+            <span class="kicker-label">The Aftermath &bull; Core Report</span>
+            <h3 class="headline-digest"><a href="story.html">‘7-Day Miracle Creams’: Skin Damage After Viral Live Sales</a></h3>
+            <p class="byline">By Rafid Kabir &bull; Dec 25, 2026</p>
+            <p>Buyers suffer chemical burns and hair loss from unapproved steroid creams hyped on Facebook Live.</p>
+          </div>
+        </article>
+
+        <article class="story-card card-vertical" data-desk="stunts">
+          <figure style="margin: 0;">
+            <div class="media-box ratio-1-1">
+              <img src="assets/photo-8.jpg" alt="Youths standing on the roof of a moving intercity train filming video">
+            </div>
+            <figcaption>Rooftop filming on moving train. Photo: Archive</figcaption>
+          </figure>
+          <div style="margin-top: 0.6rem;">
+            <span class="kicker-label">Reckless Stunts &bull; Core Report</span>
+            <h3 class="headline-digest"><a href="story.html">15 Seconds on a Moving Train Roof: The Cost of Viral Stunts</a></h3>
+            <p class="byline">By Mahbub Alam &bull; Dec 24, 2026</p>
+            <p>Young creators climb onto speeding intercity carriages and bridge railings to capture dramatic short-video clips.</p>
+          </div>
+        </article>
+
+        <article class="story-card card-horizontal" data-desk="ethics">
+          <figure style="margin: 0;">
+            <div class="media-box ratio-16-10">
+              <img src="assets/photo-9.jpg" alt="Bystanders holding up smartphones to record an injured person after a road accident">
+            </div>
+            <figcaption>Bystanders recording an accident scene. Photo: Archive</figcaption>
+          </figure>
+          <div>
+            <span class="kicker-label">Privacy &amp; Ethics &bull; Core Report</span>
+            <h3 class="headline-secondary"><a href="story.html">Help or Film? Why Bystanders Raise Cameras Before Calling 999 at Road Accidents</a></h3>
+            <p class="byline">By Farhana Chowdhury &bull; Dec 23, 2026</p>
+            <p>When traffic crashes occur, injured victims are increasingly surrounded by phone lenses instead of immediate medical aid.</p>
+          </div>
+        </article>
+
+        <article class="story-card card-horizontal" data-desk="aftermath">
+          <figure style="margin: 0;">
+            <div class="media-box ratio-16-10">
+              <img src="assets/photo-3.jpg" alt="Unlabeled skincare jars and dropper bottles">
+            </div>
+            <figcaption>Unregulated skincare jars. Photo: Archive</figcaption>
+          </figure>
+          <div>
+            <span class="kicker-label">The Aftermath &bull; Lab Follow-Up</span>
+            <h3 class="headline-secondary"><a href="story.html">Inside the Jars: What Lab Tests Found in Viral ‘Herbal’ Hair Oils &amp; Serums</a></h3>
+            <p class="byline">By Rafid Kabir &bull; Dec 21, 2026</p>
+            <p>Dermatologists break down why unlabeled online beauty mixtures cause rebound pigmentation once users stop applying them.</p>
+          </div>
+        </article>
+
+        <article class="story-card card-vertical" data-desk="cheap">
+          <figure style="margin: 0;">
+            <div class="media-box ratio-1-1">
+              <img src="assets/photo-7.jpg" alt="Rupa Biswas 1982 Disco Jazz album cover">
+            </div>
+            <figcaption>1982 Disco Jazz cover. Photo: Archive</figcaption>
+          </figure>
+          <div style="margin-top: 0.6rem;">
+            <span class="kicker-label">Cheap Trends &bull; Viral Loop</span>
+            <h3 class="headline-digest"><a href="story.html">44 Years Later: How Gaming Clips Made a 1982 Bengali Track Go Viral</a></h3>
+            <p class="byline">By Tasneem Ahmed &bull; Dec 19, 2026</p>
+            <p>Rupa Biswas’s forgotten disco track ‘Aaj Shanibar’ surged across short-video feeds decades after its release.</p>
+          </div>
+        </article>
+
+        <article class="story-card card-vertical" data-desk="stunts">
+          <div style="padding-top: 0.5rem;">
+            <span class="kicker-label">Reckless Stunts &bull; Safety Advisory</span>
+            <h3 class="headline-digest"><a href="story.html">Railway Police Step Up Patrols at Popular Filming Crossings</a></h3>
+            <p class="byline">By Mahbub Alam &bull; Dec 18, 2026</p>
+            <p>Authorities warn that filming near overhead wires and moving tracks carries strict legal penalties.</p>
+          </div>
+        </article>
+
+        <article class="story-card card-horizontal" data-desk="ethics">
+          <div>
+            <span class="kicker-label">Privacy &amp; Ethics &bull; Legal Brief</span>
+            <h3 class="headline-secondary"><a href="story.html">Digital Consent: What the Law Says About Posting Accident &amp; Hospital Videos</a></h3>
+            <p class="byline">By Farhana Chowdhury &bull; Dec 16, 2026</p>
+            <p>Legal experts outline how filming vulnerable individuals without consent violates basic privacy protections.</p>
+          </div>
+          <div>
+            <p style="font-size: var(--text-sm); color: var(--text-muted); border-left: 2px solid var(--border-heavy); padding-left: 1rem;">
+              “In an emergency, your phone belongs in your pocket—or dialing 999—never pointed at a bleeding stranger.”
+            </p>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <footer class="broadsheet-footer">
+      <div><strong>VIRALPHOBIA</strong> &bull; Section Desks Archive</div>
+      <div>
+        <a href="index.html">Front Page</a> &bull;
+        <a href="desks.html">Section Desks</a> &bull;
+        <a href="story.html">Feature Read</a> &bull;
+        <a href="newsroom.html">Submit a Tip</a>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
