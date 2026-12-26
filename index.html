@@ -1,3 +1,4 @@
+html
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -30,90 +31,123 @@
 
     <nav class="primary-nav" aria-label="Main Navigation">
       <input type="checkbox" id="nav-toggle" class="nav-toggle-input">
-      <label for="nav-toggle" class="nav-toggle-label">&#9776; SECTIONS</label>
+      <label for="nav-toggle" class="nav-toggle-label">☰ SECTIONS</label>
       <ul class="nav-links">
         <li><a href="index.html" class="active">Front Page</a></li>
         <li><a href="desks.html">Section Desks</a></li>
         <li><a href="story.html">Feature Investigation</a></li>
         <li><a href="newsroom.html">Newsroom &amp; Tips</a></li>
       </ul>
-      <span class="byline" style="margin-bottom: 0;">EST. 2023 &bull; DIGITAL CULTURE DESK</span>
+      <span class="byline nav-edition-tag">EST. 2023 &bull; DIGITAL CULTURE DESK</span>
     </nav>
 
-    <main class="hero-broadsheet-grid">
-      <article class="grid-col-lead">
-        <span class="kicker-label">Lead Investigation &bull; Cheap Trends</span>
-        <h2 class="headline-lead">
-          <a href="story.html">Charity Under the Flashlight: Waking Pavement Sleepers at Midnight for Viral Blanket Reels</a>
-        </h2>
-        <p class="byline">By Tasneem Ahmed &bull; Digital Culture Correspondent &bull; Dec 26, 2026</p>
+    <main>
+      <section class="hero-broadsheet-grid" aria-label="Lead Front Page Stories">
+        <article class="grid-col-lead">
+          <span class="kicker-label">Lead Investigation &bull; Cheap Trends</span>
+          <h2 class="headline-lead">
+            <a href="story.html">Charity Under the Flashlight: Waking Pavement Sleepers at Midnight for Viral Blanket Reels</a>
+          </h2>
+          <p class="byline">By Tasneem Ahmed &bull; Digital Culture Correspondent &bull; Dec 26, 2026</p>
 
-        <figure>
-          <div class="media-box ratio-16-10">
-            <img src="assets/photo-1.jpg" alt="Late-night blanket distribution filmed under bright smartphone lights on a Dhaka sidewalk">
-          </div>
-          <figcaption>Creators filming a late-night blanket handover with bright phone lights on a city pavement. Photo: Social Archive / Viralphobia</figcaption>
-        </figure>
+          <figure>
+            <div class="media-box ratio-16-10">
+              <img src="assets/photo-1.jpg" alt="Late-night blanket distribution filmed under bright smartphone lights on a Dhaka sidewalk">
+            </div>
+            <figcaption>Creators filming a late-night blanket handover with bright phone lights on a city pavement. Photo: Social Archive / Viralphobia</figcaption>
+          </figure>
 
-        <p style="margin-bottom: 1rem;">
-          Across winter sidewalks in Dhaka, groups of content creators arrive after midnight with ring lights, microphones, and a small stack of blankets. Instead of quiet assistance, sleeping day-laborers and elderly pavement dwellers are abruptly woken by camera flashes to perform gratitude on cue.
-        </p>
-        <p style="margin-bottom: 1rem;">
-          Once the fifteen-second reel is uploaded with emotional background music, the crew departs—leaving behind startled residents whose only uninterrupted rest of the night was traded for algorithmic engagement.
-        </p>
-        <p><a href="story.html" style="font-family: var(--font-mono); font-size: var(--text-xs); text-decoration: underline;">READ FULL INVESTIGATION &amp; ETHICS LOG &rarr;</a></p>
-      </article>
+          <p class="lead-copy">
+            Across winter sidewalks in Dhaka, groups of content creators arrive after midnight with ring lights, microphones, and a small stack of blankets. Instead of quiet assistance, sleeping day-laborers and elderly pavement dwellers are abruptly woken by camera flashes to perform gratitude on cue.
+          </p>
+          <p class="lead-copy">
+            Once the fifteen-second reel is uploaded with emotional background music, the crew departs—leaving behind startled residents whose only uninterrupted rest of the night was traded for algorithmic engagement.
+          </p>
+          <p><a href="story.html" class="lead-cta">READ FULL INVESTIGATION &amp; ETHICS LOG &rarr;</a></p>
+        </article>
 
-      <article class="grid-col-behind">
-        <span class="kicker-label">The Aftermath</span>
-        <h3 class="headline-secondary">
-          <a href="story.html">‘7-Day Miracle Creams’: Inside the Skin Damage Left Behind by Viral Live-Stream Cosmetics</a>
-        </h3>
-        <p class="byline">By Rafid Kabir &bull; Consumer Aftermath Desk</p>
+        <article class="grid-col-behind">
+          <span class="kicker-label">The Aftermath</span>
+          <h3 class="headline-secondary">
+            <a href="story.html">‘7-Day Miracle Creams’: Inside the Skin Damage Left Behind by Viral Live-Stream Cosmetics</a>
+          </h3>
+          <p class="byline">By Rafid Kabir &bull; Consumer Aftermath Desk</p>
 
-        <figure>
-          <div class="media-box ratio-4-5">
-            <img src="assets/photo-2.jpg" alt="BSTI officials displaying seized counterfeit and steroid-laced viral skincare jars">
-          </div>
-          <figcaption>Unapproved viral whitening creams seized during a regulatory drive in Dhaka. Photo: BSTI Archive / Viralphobia</figcaption>
-        </figure>
+          <figure>
+            <div class="media-box ratio-4-5">
+              <img src="assets/photo-2.jpg" alt="BSTI officials displaying seized counterfeit and steroid-laced viral skincare jars">
+            </div>
+            <figcaption>Unapproved viral whitening creams seized during a regulatory drive in Dhaka. Photo: BSTI Archive / Viralphobia</figcaption>
+          </figure>
 
-        <p style="margin-bottom: 1rem;">
-          Promoted aggressively through filtered Facebook Live sessions, unregulated “herbal” night creams and hair oils promise instant transformations. Following recent BSTI raids, dermatologists report a sharp rise in chemical burns, severe acne, and permanent skin thinning among buyers.
-        </p>
-        <blockquote class="pull-quote" style="font-size: var(--text-base); margin: 1rem 0;">
-          “When I messaged the page about rashes on my face after three days, they blocked my account immediately.”
-          <footer style="font-family: var(--font-mono); font-size: var(--text-xs); font-style: normal; margin-top: 0.4rem;">— Sumaiya Akter, Online Buyer in Mirpur</footer>
-        </blockquote>
-      </article>
+          <p class="lead-copy">
+            Promoted aggressively through filtered Facebook Live sessions, unregulated “herbal” night creams and hair oils promise instant transformations. Following recent BSTI raids, dermatologists report a sharp rise in chemical burns, severe acne, and permanent skin thinning among buyers.
+          </p>
+          <blockquote class="pull-quote">
+            “When I messaged the page about rashes on my face after three days, they blocked my account immediately.”
+            <footer class="quote-source">— Sumaiya Akter, Online Buyer in Mirpur</footer>
+          </blockquote>
+        </article>
 
-      <aside aria-label="Reckless Stunts and Privacy Digest">
-        <span class="kicker-label">Urgent Dispatch</span>
+        <aside class="urgent-dispatch-rail" aria-label="Reckless Stunts and Privacy Digest">
+          <span class="kicker-label">Urgent Dispatch</span>
 
-        <div style="padding-bottom: 1rem; margin-bottom: 1rem; border-bottom: 1px solid var(--border-hairline);">
-          <p class="byline" style="margin-bottom: 0.2rem; color: var(--accent-ochre);">PRIVACY &amp; ETHICS</p>
-          <h4 class="headline-digest"><a href="desks.html">Help or Film? Bystanders Raise Phones at Road Accidents</a></h4>
-          <p style="font-size: var(--text-sm);">Injured commuters wait for transport while crowds record vertical videos for instant uploads.</p>
+          <article class="digest-item">
+            <p class="byline digest-kicker">PRIVACY &amp; ETHICS</p>
+            <h4 class="headline-digest"><a href="desks.html">Help or Film? Bystanders Raise Phones at Road Accidents</a></h4>
+            <p class="digest-summary">Injured commuters wait for transport while crowds record vertical videos for instant uploads.</p>
+          </article>
+
+          <article class="digest-item">
+            <p class="byline digest-kicker">RECKLESS STUNTS</p>
+            <h4 class="headline-digest"><a href="desks.html">15 Seconds on a Moving Train Roof</a></h4>
+            <p class="digest-summary">Young creators risk fatal falls on intercity carriages to capture dramatic slow-motion reels.</p>
+          </article>
+
+          <article class="digest-item">
+            <p class="byline digest-kicker">PRODUCT AUDIT</p>
+            <h4 class="headline-digest"><a href="desks.html">Mercury &amp; Steroids in Viral Jars</a></h4>
+            <p class="digest-summary">Lab tests reveal hazardous heavy metals hidden inside unbranded social media beauty bundles.</p>
+          </article>
+
+          <article class="digest-item-last">
+            <p class="byline digest-kicker">READER DESK</p>
+            <h4 class="headline-digest"><a href="newsroom.html">Report a Harmful Viral Trend</a></h4>
+            <p class="digest-summary">Submit links or firsthand accounts to our digital ethics desk.</p>
+          </article>
+        </aside>
+      </section>
+
+      <!-- Added Required Opinion & Editorial Digest Section -->
+      <section class="opinion-digest-section" aria-labelledby="opinion-digest-heading">
+        <header class="opinion-section-header">
+          <span class="kicker-label">Opinion &amp; Editorial Digest</span>
+          <h2 id="opinion-digest-heading" class="headline-secondary">Voices on Digital Accountability</h2>
+        </header>
+
+        <div class="opinion-digest-grid">
+          <article class="opinion-card">
+            <p class="byline digest-kicker">EDITORIAL BOARD</p>
+            <h3 class="headline-digest"><a href="story.html">Empathy Is Not a Content Format</a></h3>
+            <p class="digest-summary">True winter relief happens quietly without ring lights, microphones, or algorithms monetizing human vulnerability.</p>
+            <p class="byline">By The Viralphobia Editorial Board</p>
+          </article>
+
+          <article class="opinion-card">
+            <p class="byline digest-kicker">GUEST COLUMN &bull; CIVIC LAW</p>
+            <h3 class="headline-digest"><a href="story.html">Why Filming Accident Victims Violates Civic Duty</a></h3>
+            <p class="digest-summary">When crowds block ambulances to record vertical clips, viral fame comes at the cost of emergency survival.</p>
+            <p class="byline">By Farhana Rahman &bull; Dhaka Legal Observer</p>
+          </article>
+
+          <article class="opinion-card">
+            <p class="byline digest-kicker">MEDIA CRITIQUE</p>
+            <h3 class="headline-digest"><a href="story.html">The Unregulated Economy of Live-Stream Cosmetics</a></h3>
+            <p class="digest-summary">Platforms profit from boosted beauty ads while buyers absorb the medical fallout of unlabeled steroid creams.</p>
+            <p class="byline">By Tanvir Hasan &bull; Consumer Rights Columnist</p>
+          </article>
         </div>
-
-        <div style="padding-bottom: 1rem; margin-bottom: 1rem; border-bottom: 1px solid var(--border-hairline);">
-          <p class="byline" style="margin-bottom: 0.2rem; color: var(--accent-ochre);">RECKLESS STUNTS</p>
-          <h4 class="headline-digest"><a href="desks.html">15 Seconds on a Moving Train Roof</a></h4>
-          <p style="font-size: var(--text-sm);">Young creators risk fatal falls on intercity carriages to capture dramatic slow-motion reels.</p>
-        </div>
-
-        <div style="padding-bottom: 1rem; margin-bottom: 1rem; border-bottom: 1px solid var(--border-hairline);">
-          <p class="byline" style="margin-bottom: 0.2rem; color: var(--accent-ochre);">PRODUCT AUDIT</p>
-          <h4 class="headline-digest"><a href="desks.html">Mercury &amp; Steroids in Viral Jars</a></h4>
-          <p style="font-size: var(--text-sm);">Lab tests reveal hazardous heavy metals hidden inside unbranded social media beauty bundles.</p>
-        </div>
-
-        <div>
-          <p class="byline" style="margin-bottom: 0.2rem; color: var(--accent-ochre);">READER DESK</p>
-          <h4 class="headline-digest"><a href="newsroom.html">Report a Harmful Viral Trend</a></h4>
-          <p style="font-size: var(--text-sm);">Submit links or firsthand accounts to our digital ethics desk.</p>
-        </div>
-      </aside>
+      </section>
     </main>
 
     <footer class="broadsheet-footer">
@@ -121,12 +155,12 @@
         <strong>VIRALPHOBIA</strong><br>
         <span>Independent Digital Culture &amp; Aftermath Journalism, Dhaka.</span>
       </div>
-      <div>
+      <nav aria-label="Footer Navigation">
         <a href="index.html">Front Page</a> &bull;
         <a href="desks.html">Section Desks</a> &bull;
-        <a href="story.html">Feature Read</a> &bull;
-        <a href="newsroom.html">Submit a Tip</a>
-      </div>
+        <a href="story.html">Feature Investigation</a> &bull;
+        <a href="newsroom.html">Newsroom &amp; Tips</a>
+      </nav>
     </footer>
   </div>
 </body>
